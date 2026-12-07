@@ -371,3 +371,6 @@ p.lead{color:var(--muted);font-size:1.125rem;max-width:640px}
 .detail-actions{display:flex;gap:12px}
 .detail-actions .btn{flex:1}
 .detail-desc{white-space:pre-line}
+
+/* ===== Конвертер валюты ===== */
+.converter{max-width:520px;margin:0 auto}
